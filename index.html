@@ -1,141 +1,148 @@
 <!DOCTYPE html>
-<html lang="tr" class="scroll-smooth">
+<html lang="tr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gram Altın — Anlık Altın, Gümüş ve Döviz Takibi</title>
-    <meta name="description"
-        content="Gram altın, çeyrek altın, gümüş, Dolar ve Euro fiyatlarını anlık takip edin; kişisel cüzdanınızı ve ana ekran iOS widget'larınızı yönetin.">
+    <title>Gram Altın - Altın ve Döviz Takip</title>
+    <meta name="description" content="Gram altın, çeyrek, gümüş, Dolar ve Euro fiyatlarını anlık takip edin; kişisel cüzdanınızı oluşturun ve canlı iOS widget'larıyla izleyin.">
     <meta name="theme-color" content="#121212">
     <link rel="icon" type="image/png" href="assets/icon.png">
     <link rel="apple-touch-icon" href="assets/icon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="canonical" href="https://alierensevinc.github.io/gramaltin/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Gram Altın — Anlık Altın, Gümüş ve Döviz Takibi">
-    <meta property="og:description" content="Gram altın, çeyrek altın, gümüş, Dolar ve Euro fiyatlarını anlık takip edin; kişisel cüzdanınızı ve ana ekran iOS widget'larınızı yönetin.">
+    <meta property="og:title" content="Gram Altın - Altın ve Döviz Takip">
+    <meta property="og:description" content="Gram altın, çeyrek, gümüş, Dolar ve Euro fiyatlarını anlık takip edin; kişisel cüzdanınızı oluşturun ve canlı iOS widget'larıyla izleyin.">
     <meta property="og:image" content="https://alierensevinc.github.io/gramaltin/assets/icon.png">
     <meta property="og:url" content="https://alierensevinc.github.io/gramaltin/">
     <meta name="twitter:card" content="summary">
     <meta name="apple-itunes-app" content="app-id=6754817948">
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="antialiased bg-[#121212] text-white selection:bg-[#FFD700] selection:text-[#121212]">
+<body>
 
-    <nav class="fixed w-full z-50 top-0 apple-blur border-b border-[#2A2A2A]">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-3">
-                <img src="assets/icon.png" alt="Gram Altın" class="w-9 h-9 rounded-xl border border-[#333333]">
-                <span class="text-lg font-semibold tracking-tight text-white">Gram Altın</span>
-            </a>
-            <a href="https://apps.apple.com/tr/app/anl%C4%B1k-gram-alt%C4%B1n-fiyatlar%C4%B1/id6754817948"
-                class="bg-[#FFD700] text-[#121212] px-5 py-2 rounded-full text-sm font-semibold hover:bg-[#ffe14d] transition-all">
-                İndir
-            </a>
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Gram Altın</a>
+            <nav class="nav-links" aria-label="Ana menü">
+                <a href="#features">Özellikler</a>
+                <a href="#screenshots">Ekran Görüntüleri</a>
+                <a class="btn" href="https://apps.apple.com/app/id6754817948">İndir</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <section class="pt-28 pb-16 px-6">
-        <div class="max-w-5xl mx-auto text-center">
-            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-6 gradient-text leading-tight pb-2">
-                Piyasaları Anlık Takip Edin
-            </h1>
-            <p class="text-lg md:text-2xl text-[#AAAAAA] mb-10 max-w-2xl mx-auto leading-relaxed">
-                Gram altın, gümüş, Dolar ve Euro fiyatlarını takip edin; kişisel cüzdanınızı oluşturup canlı iOS widget'larıyla tek bakışta izleyin.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="https://apps.apple.com/tr/app/anl%C4%B1k-gram-alt%C4%B1n-fiyatlar%C4%B1/id6754817948"
-                    class="transition-transform hover:scale-[1.02] active:scale-95">
-                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
-                        alt="App Store'dan İndirin" class="h-14">
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-20 bg-[#181818] border-y border-[#262626] px-6">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="text-center p-6 rounded-2xl bg-[#1E1E1E] border border-[#333333]">
-                    <div
-                        class="w-14 h-14 bg-[#2A2A2A] rounded-2xl flex items-center justify-center mx-auto mb-5 text-[#FFD700]">
-                        <i data-lucide="activity"></i>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">iPhone için altın ve döviz takibi</span>
+                    <h1>Piyasaları <span>anlık takip edin.</span></h1>
+                    <p class="lead">Gram altın, gümüş, Dolar ve Euro fiyatlarını takip edin; kişisel cüzdanınızı oluşturup canlı iOS widget'larıyla tek bakışta izleyin.</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="https://apps.apple.com/app/id6754817948">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store'dan İndirin" width="162" height="54">
+                        </a>
+                        <div class="store-meta">
+                            <span>Ücretsiz</span>
+                            <span>Canlı widget'lar</span>
+                            <span>Koyu tema</span>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-bold mb-3 text-white">Anlık Altın & Döviz</h3>
-                    <p class="text-[#AAAAAA] leading-relaxed">Gram altın, çeyrek, gümüş, Dolar ve Euro fiyatlarını sade ve koyu tema arayüzüyle anlık olarak takip edin.</p>
                 </div>
-                <div class="text-center p-6 rounded-2xl bg-[#1E1E1E] border border-[#333333]">
-                    <div
-                        class="w-14 h-14 bg-[#2A2A2A] rounded-2xl flex items-center justify-center mx-auto mb-5 text-[#FFD700]">
-                        <i data-lucide="wallet"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-white">Kişisel Cüzdan & Favoriler</h3>
-                    <p class="text-[#AAAAAA] leading-relaxed">Sahip olduğunuz altın ve döviz varlıklarını cüzdanınıza ekleyin; toplam portföy değerinizi ve favorilerinizi tek ekranda görün.</p>
-                </div>
-                <div class="text-center p-6 rounded-2xl bg-[#1E1E1E] border border-[#333333]">
-                    <div
-                        class="w-14 h-14 bg-[#2A2A2A] rounded-2xl flex items-center justify-center mx-auto mb-5 text-[#FFD700]">
-                        <i data-lucide="layout-grid"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3 text-white">Canlı iOS Widget'ları</h3>
-                    <p class="text-[#AAAAAA] leading-relaxed">Ana ekranınıza Gram Altın ve Gümüş widget'ları ekleyerek uygulamayı açmadan güncel satış fiyatlarını izleyin.</p>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/screen-2.png" alt=""></div>
+                    <div class="phone front"><img src="assets/screen-1.png" alt=""></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="py-20 overflow-hidden px-6">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl md:text-5xl font-bold text-center mb-14 tracking-tight text-white">
-                Uygulamayı Keşfedin
-            </h2>
-            <div class="flex lg:grid lg:grid-cols-4 gap-6 overflow-x-auto lg:overflow-visible pb-6 lg:pb-0 no-scrollbar snap-x snap-mandatory">
-                <div class="flex-shrink-0 w-64 lg:w-auto snap-start">
-                    <img src="assets/1.PNG" alt="Gram Altın Ana Ekran"
-                        class="w-full h-auto rounded-3xl shadow-2xl border border-[#333333]">
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>İhtiyacınız olan her şey tek ekranda</h2>
+                    <p>Sade ve koyu temalı bir arayüzle fiyatları, varlıklarınızı ve favorilerinizi hızla görün.</p>
                 </div>
-                <div class="flex-shrink-0 w-64 lg:w-auto snap-start">
-                    <img src="assets/2.PNG" alt="Tüm Piyasalar"
-                        class="w-full h-auto rounded-3xl shadow-2xl border border-[#333333]">
-                </div>
-                <div class="flex-shrink-0 w-64 lg:w-auto snap-start">
-                    <img src="assets/3.PNG" alt="Kişisel Cüzdan"
-                        class="w-full h-auto rounded-3xl shadow-2xl border border-[#333333]">
-                </div>
-                <div class="flex-shrink-0 w-64 lg:w-auto snap-start">
-                    <img src="assets/4.PNG" alt="Ana Ekran Widget'ları"
-                        class="w-full h-auto rounded-3xl shadow-2xl border border-[#333333]">
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <footer class="py-14 bg-[#121212] border-t border-[#262626] px-6">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <div class="text-center md:text-left">
-                <div class="flex items-center space-x-3 mb-3 justify-center md:justify-start">
-                    <img src="assets/icon.png" alt="Gram Altın" class="w-7 h-7 rounded-lg border border-[#333333]">
-                    <span class="font-bold text-white">Gram Altın</span>
+                <div class="features">
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></svg></div>
+                        <h3>Anlık altın ve döviz</h3>
+                        <p>Gram altın, çeyrek, gümüş, Dolar ve Euro fiyatlarını sade ve koyu temalı arayüzle anlık olarak takip edin.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+                        <h3>Kişisel cüzdan ve favoriler</h3>
+                        <p>Sahip olduğunuz altın ve döviz varlıklarını cüzdanınıza ekleyin; toplam portföy değerinizi ve favorilerinizi tek ekranda görün.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                        <h3>Canlı iOS widget'ları</h3>
+                        <p>Ana ekranınıza Gram Altın ve Gümüş widget'ları ekleyerek uygulamayı açmadan güncel satış fiyatlarını izleyin.</p>
+                    </article>
                 </div>
-                <p class="text-[#666666] text-sm">© 2026 Gram Altın</p>
+
             </div>
-            <div class="flex flex-wrap justify-center gap-8 text-sm text-[#AAAAAA]">
-                <a href="privacy-policy.html" class="hover:text-[#FFD700] transition-colors">Gizlilik Politikası</a>
-                <a href="terms-and-conditions.html" class="hover:text-[#FFD700] transition-colors">Şartlar ve Koşullar</a>
-                <a href="mailto:sevinc.aeren@gmail.com" class="hover:text-[#FFD700] transition-colors">Geri Bildirim</a>
+        </section>
+
+        <section id="screenshots" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Uygulamayı keşfedin</h2>
+                    <p>Fiyatlar, cüzdan ve widget'lar bir arada.</p>
+                </div>
             </div>
+            <div class="gallery">
+                <figure>
+                    <div class="phone"><img src="assets/screen-1.png" alt="Toplam varlık değeri ve piyasa özeti" loading="lazy"></div>
+                    <figcaption>Ana sayfa<small>Toplam değer ve piyasa özeti</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-2.png" alt="Cüzdandaki varlıkların listesi ve toplam değeri" loading="lazy"></div>
+                    <figcaption>Cüzdan<small>Varlıklarınız tek ekranda</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-3.png" alt="Altın ve döviz alış satış fiyatları listesi" loading="lazy"></div>
+                    <figcaption>Tüm piyasalar<small>Alış ve satış fiyatları</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-4.png" alt="Ana ekranda gram altın ve gümüş widget'ları" loading="lazy"></div>
+                    <figcaption>Widget'lar<small>Uygulamayı açmadan izleyin</small></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="Gram Altın uygulama ikonu">
+                    <h2>Altın ve döviz fiyatları cebinizde</h2>
+                    <p>Gram Altın'ı App Store'dan ücretsiz indirin.</p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6754817948">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store'dan İndirin" width="162" height="54">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Gram Altın</a>
+            <nav aria-label="Alt menü">
+                <a href="https://apps.apple.com/app/id6754817948">App Store</a>
+                <a href="privacy-policy.html">Gizlilik Politikası</a>
+                <a href="terms-and-conditions.html">Kullanım Koşulları</a>
+                <a href="mailto:sevinc.aeren@gmail.com">İletişim</a>
+            </nav>
+            <span>&copy; 2026 Ali Eren Sevinç</span>
         </div>
     </footer>
 
-    <script>
-        lucide.createIcons();
-    </script>
 </body>
 
 </html>
